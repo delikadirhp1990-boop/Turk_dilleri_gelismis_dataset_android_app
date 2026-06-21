@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "490480629851",
+    "project_id": "tdvys-725f1",
+    "storage_bucket": "tdvys-725f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:490480629851:android:715434d33e99c4574b677e",
+        "android_client_info": {
+          "package_name": "com.example.turk_dilleri_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHgfn4Ux2BqRBHWyGGtpwlJCEMs4K9kK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
